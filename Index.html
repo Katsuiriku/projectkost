@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kos Julianto - Hunian Nyaman & Terjangkau</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="sources/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="#" class="logo"><span class="jul">Jul</span><span class="anto">ianto</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#rooms">Kamar</a></li>
+                <li><a href="#facilities">Fasilitas</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Kos <span class="highlight">Julianto</span></h1>
+            <p>Hunian nyaman dengan fasilitas lengkap di lokasi strategis dekat dengan kampus , minimarket , gereja dan
+                masjid. Tempat tinggal ideal untuk mahasiswa dengan harga terjangkau dan kenyamanan maksimal.</p>
+            <a href="#contact" class="cta-button">Hubungi Kami</a>
+        </div>
+        <div class="map-container">
+            <iframe id="map"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2424.278080839664!2d124.88675088236087!3d1.5095771971909444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3287a1000dc71f4d%3A0xe4bcc9c6935b9915!2sKOST%20JULIANTO!5e1!3m2!1sid!2sid!4v1777572458904!5m2!1sid!2sid"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade" style="border:0;" allowfullscreen=""
+                loading="lazy"></iframe>
+        </div>
+    </section>
+
+
+    <section id="about" class="about-section container">
+        <h2 class="section-title">Tentang Kami</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Kos Julianto hadir untuk memberikan pengalaman tinggal yang nyaman dan menyenangkan. Berlokasi di
+                    area strategis dekat kampus dan tempat ibadah, kami menawarkan kamar bersih dengan fasilitas lengkap
+                    dengan harga terjangkau untuk mahasiswa.</p>
+                <ul class="features">
+                    <li><i class="fas fa-check"></i> Lokasi Strategis</li>
+                    <li><i class="fas fa-check"></i> Harga Terjangkau</li>
+                    <li><i class="fas fa-check"></i> Fasilitas Lengkap</li>
+                    <li><i class="fas fa-check"></i> Keamanan 24 Jam</li>
+                    <li><i class="fas fa-check"></i> WiFi Gratis</li>
+                </ul>
+            </div>
+            <div class="about-image">
+                <img src="img/depan_kamar.jpeg" alt="Kos Julianto">
+            </div>
+        </div>
+    </section>
+
+
+    <section id="rooms" class="rooms-section">
+        <div class="container">
+            <!-- AC Room - KIRI -->
+            <div class="room-type">
+                <div class="room-image">
+                    <img src="img/kamar_ac.jpeg" alt="Kamar AC">
+                </div>
+                <div class="room-content">
+                    <h2 class="room-title">Kamar AC</h2>
+                    <h3 class="room-price">Rp 1.500.000 <span>/bulan</span></h3>
+                    <ul class="room-features">
+                        <li><i class="fas fa-snowflake"></i> AC 1 PK</li>
+                        <li><i class="fas fa-bed"></i> Kasur Single</li>
+                        <li><i class="fas fa-shower"></i> Kamar Mandi Dalam</li>
+                        <li><i class="fas fa-wifi"></i> WiFi Gratis</li>
+                        <li><i class="fas fa-table"></i> Meja Belajar</li>
+                        <li><i class="fas fa-wardrobe"></i> Lemari</li>
+                        <li><i class="fas fa-wardrobe"></i> Kulkas</li>
+                    </ul>
+                    <a href="#contact" class="room-cta">Pesan Kamar</a>
+                </div>
+            </div>
+
+
+            <div class="room-type reverse">
+                <div class="room-content">
+                    <h2 class="room-title">Kamar Non-AC</h2>
+                    <h3 class="room-price">Rp 900.000 <span>/bulan</span></h3>
+                    <ul class="room-features">
+                        <li><i class="fas fa-fan"></i> Kipas Angin</li>
+                        <li><i class="fas fa-bed"></i> Kasur Single</li>
+                        <li><i class="fas fa-shower"></i> Kamar Mandi Dalam</li>
+                        <li><i class="fas fa-wifi"></i> WiFi Gratis</li>
+                        <li><i class="fas fa-table"></i> Meja Belajar</li>
+                        <li><i class="fas fa-wardrobe"></i> Lemari</li>
+                    </ul>
+                    <a href="#contact" class="room-cta">Pesan Kamar</a>
+                </div>
+                <div class="room-image">
+                    <img src="img/kamar_non_ac.jpeg" alt="Kamar Non-AC">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="facilities" class="facilities-section">
+        <div class="container">
+            <h2 class="section-title">Fasilitas</h2>
+            <div class="facilities-grid">
+                <div class="facility-card">
+                    <img src="img/parkiran.jpeg">
+                    <h3>Parkir Motor</h3>
+                    <p>Ada area parkir luas dan aman untuk motor penghuni</p>
+                </div>
+                <div class="facility-card">
+                    <img src="img/dapur_bersama.jpeg" alt="Dapur Bersama">
+                    <h3>Dapur Bersama</h3>
+                    <p>Dapur lengkap untuk masak sendiri dengan peralatan lengkap</p>
+                </div>
+                <div class="facility-card">
+                    <img src="img/musholla.jpeg" alt="Kamar Mandi Dalam">
+                    <h3>Musholla</h3>
+                    <p>Tempat Beribadah tersendiri</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW GALLERY SECTION -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Gallery</h2>
+            <div class="gallery-grid">
+                <!-- Row 1 - 5 Photos Connected -->
+                <div class="gallery-row">
+                    <div class="gallery-item"
+                        style="background-image: url('img/ac.jpeg');">
+                    </div>
+                    <div class="gallery-item"
+                        style="background-image: url('img/kamar_ac.jpeg');">
+                    </div>
+                    <div class="gallery-item"
+                        style="background-image: url('img/depan_kamar.jpeg');">
+                    </div>
+                    <div class="gallery-item"
+                        style="background-image: url('img/dapur_bersama.jpeg');">
+                    </div>
+                    <div class="gallery-item"
+                        style="background-image: url('img/kamar1.jpeg');">
+                    </div>
+                    
+                </div>
+                <!-- Row 2 - 5 Photos Connected -->
+                <div class="gallery-row">
+                    <div class="gallery-item"
+                        style="background-image: url('img/dapur_bersama2.jpeg');">
+                    </div>
+                    <div class="gallery-item"
+                        style="background-image: url('img/halaman_luar1.jpeg');">
+                    </div>
+                    <div class="gallery-item"
+                        style="background-image: url('img/kamar_mandi.jpeg');">
+                    </div>
+                    <div class="gallery-item"
+                        style="background-image: url('img/musholla.jpeg');">
+                    </div>
+                    <div class="gallery-item"
+                        style="background-image: url('img/parkiran.jpeg');">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section container">
+        <h2 class="section-title">Hubungi Kami</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3><i class="fas fa-map-marker-alt"></i> Lokasi Kami</h3>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>Telepon</h4>
+                        <p>+62 822-1798-1474</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>info@kosjulianto.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>Jam Buka</h4>
+                        <p>24 Jam</p>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <input type="text" placeholder="Nama Lengkap" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="Nomor Telepon" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea rows="5" placeholder="Pesan Anda" required></textarea>
+                </div>
+                <button type="submit" class="cta-button">Kirim Pesan</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-links">
+            <a href="https://api.whatsapp.com/send/?phone=6282189256469&text&type=phone_number&app_absent=0"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.instagram.com/kosjuliant"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+        </div>
+        <p>&copy; 2026 Kos Julianto. Semua hak dilindungi.</p>
+    </footer>
+
+    <script src="sources/script.js"></script>
+</body>
+
+</html>
